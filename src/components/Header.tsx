@@ -1,4 +1,4 @@
-export default function Header() {
+export default function Header({ darkMode, toggleTheme }) {
   return (
     <header className="page">
       <div className="introduction">
@@ -28,6 +28,25 @@ export default function Header() {
           creating practical digital solutions.
         </div>
       </div>
+
+      {/* Light and Dark Mode */}
+      <button
+        className={`theme-toggle ${darkMode ? "is-dark" : "is-light"}`}
+        onClick={toggleTheme}
+        aria-label="Toggle theme"
+        aria-pressed={darkMode}
+      >
+        <span className="theme-toggle-circle">
+          <img
+            src={
+              darkMode
+                ? "/assets/icons/moon-stars.svg"
+                : "/assets/icons/sun.svg"
+            }
+            alt=""
+          />
+        </span>
+      </button>
 
       {/* Technologies */}
       <div className="button-social-media">
@@ -85,14 +104,17 @@ export default function Header() {
           <img src="/assets/icons/node-js.svg" alt="" width={40} height={40} />
           <span>Node.js</span>
         </div>
+
         <div className="technologies">
           <img src="/assets/icons/next.png" alt="" width={40} height={40} />
           <span>Next.js</span>
         </div>
+
         <div className="technologies">
           <img src="/assets/icons/devops.png" alt="" width={40} height={40} />
           <span>DevOps</span>
         </div>
+
         <div className="technologies">
           <img src="/assets/icons/aws.png" alt="" width={40} height={40} />
           <span>AWS</span>

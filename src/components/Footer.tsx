@@ -35,7 +35,7 @@ export default function Footer() {
             target="_blank"
             className="contact"
           >
-            <img src="/assets/icons/e-mai.png" alt="" width={20} height={20} />
+            <img src="/assets/icons/email.svg" alt="" width={20} height={20} />
             <span>Email</span>
             <img
               src="/assets/icons/arrow-2.svg"
