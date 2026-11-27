@@ -1,4 +1,8 @@
-export default function Header({ darkMode, toggleTheme }) {
+interface HeaderProps {
+  darkMode: boolean;
+  toggleTheme: () => void;
+}
+export default function Header({ darkMode, toggleTheme }: HeaderProps) {
   return (
     <header className="page">
       <div className="introduction">
